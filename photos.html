@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>照片墙 · lulufa 的小站</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">lulufa</a>
+            <ul>
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于</a></li>
+                <li><a href="photos.html" class="active">照片墙</a></li>
+                <li><a href="archive.html">归档</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="font-size: 2rem; margin-bottom: 1rem;">照片墙</h1>
+        <p style="color: var(--muted); margin-bottom: 2rem;">生活的边角料,按下快门的瞬间。</p>
+
+        <div class="empty-state">
+            <p style="font-size: 1.1rem; margin-bottom: 1rem;">📷 还没有照片</p>
+            <p>把照片放到 <code>images/</code> 文件夹,然后在 <code>js/photos.js</code> 里登记一下就行。</p>
+            <p style="margin-top: 1rem;">具体步骤看 <a href="https://github.com/lulufa123/lulufa-space" target="_blank">README.md</a>。</p>
+        </div>
+
+        <div class="gallery" id="gallery" style="display: none;">
+            <!-- 照片由 js/photos.js 自动加载 -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 lulufa · 由 Vercel 托管</p>
+    </footer>
+
+    <script src="js/photos.js"></script>
+</body>
+</html>
